@@ -1,0 +1,38 @@
+    1  sudo bash -c "$(wget -qO- https://raw.githubusercontent.com/OutlineFounda
+tion/outline-apps/master/server_manager/install_scripts/install_server.sh)"
+    2  ping https://www.instagram.com/
+    3  ping ya.ru
+    4  ping instagram.com/
+    5  ping instagram.com
+    6  docker ps
+    7  docker logs shadowbox
+    8  ss -tulpn | grep shadowbox
+    9  ping instagram.com
+   10  history
+   11  docker ps
+   12  docker logs shadowbox
+   13  cat /opt/outline/persisted-state/outline-ss-server/config.yml
+   14  nano /opt/outline/persisted-state/outline-ss-server/config.yml
+   15  docker restart shadowbox
+   16  cat /opt/outline/access.txt
+   17  history
+   18  cat /opt/outline/access.txt
+   19  history
+   20  sudo apt-install python3
+   21  sudo apt-get python3
+   22  sudo apt install python3
+   23  python3 --version
+   24  pwd
+   25  ls /
+   26  ls
+   27  ls /opt/
+   28  cd /opt/
+   29  git clone https://github.com/Andkpz/Flask_example.git
+   30  ls
+   31  cd Flask_example/
+   32  ls
+   33  docker build -t flask-app .
+   34  docker run -p 5000:5000 flask-app
+   35  docker run -p 0.0.0.0:5000 flask-app
+   36  docker run -p 8080:8080 flask-app
+   37  history > log.txt
